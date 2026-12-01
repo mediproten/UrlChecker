@@ -1,0 +1,189 @@
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>URL Checker | بررسی امنیت لینک</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid-background"></div>
+    </div>
+
+    <header>
+        <div class="main-header">
+
+            <div class="site-logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <p>URL</p>
+                <p class="purple">Checker</p>
+            </div>
+
+            <button id="theme_change_btn" type="button">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <div class="box">
+            <div class="circle"></div>
+            <p>بررسی امنیت لینک‌ها</p>
+        </div>
+
+        <div class="title">
+            <p>قبل از کلیک، بررسی کن!</p>
+            <span>
+                لینک‌های مشکوک را شناسایی کن و قبل از ورود به سایت‌ها،
+                از وضعیت امنیت آن‌ها باخبر شو.
+            </span>
+        </div>
+
+        <div class="main-box">
+
+            <div class="title-text">
+
+                <div class="titles">
+                    <b>URL Safety</b>
+                    <b class="purple">Checker</b>
+                </div>
+
+                <p class="text">
+                    لینک مورد نظرت را وارد کن تا وضعیت امنیت آن بررسی شود.
+                </p>
+
+            </div>
+
+            <form class="main-section">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-link"></i>
+
+                    <input
+                        id="main_input"
+                        type="text"
+                        required
+                        placeholder="https://example.com"
+                    >
+
+                    <i class="fa-solid fa-xmark" id="clear_btn"></i>
+
+                </div>
+
+                <div class="description">
+
+                    <span>لینک خود را وارد کنید</span>
+
+                    <p id="text-char">Empty</p>
+
+                </div>
+
+                <button id="sumbit_btn" type="submit">
+                    بررسی امنیت لینک
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </form>
+
+            <div class="result-box safe" id="result_box" hidden>
+
+                <div class="result-top-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <i class="fa-solid fa-link"></i>
+                </div>
+
+                <div class="result-status-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+
+                <div class="result-title">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <p class="link-Isvalid_text">
+                        این لینک سالم است!
+                    </p>
+
+                </div>
+
+                <p class="result-description">
+                    بر اساس بررسی‌های ما، این لینک تهدید خطرناکی ندارد
+                    و می‌توانید با خیال راحت از آن استفاده کنید.
+                </p>
+
+                <div class="result-details">
+
+                    <div class="result-item">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <span>امتیاز</span>
+
+                        <b class="result-value">۰٪</b>
+
+                    </div>
+
+                    <div class="result-item">
+
+                        <i class="fa-regular fa-calendar-days"></i>
+
+                        <span>تاریخ بررسی</span>
+
+                        <b class="result-value">امروز</b>
+
+                    </div>
+
+                    <div class="result-item">
+
+                        <i class="fa-solid fa-link"></i>
+
+                        <span>نوع لینک</span>
+
+                        <b class="result-value">HTTPS</b>
+
+                    </div>
+
+                </div>
+
+                <button id="new_test_btn" type="button">
+                    بررسی دوباره
+                    <i class="fa-solid fa-rotate-right"></i>
+                </button>
+
+            </div>
+
+            <footer>
+                <div class="titr">
+                    <p>امنیت شما، اولویت ماست.</p>
+                </div>
+            </footer>
+
+        </div>
+
+    </main>
+
+    <script src="./js/ai-analysis.js" defer></script>
+    <script src="./js/main.js" defer></script>
+
+</body>
+</html>
